@@ -15,6 +15,7 @@ Deep Learning vs. Machine Learning
 2. Intelligence
 3. Adaptability
 
+4 Types of AI:
 1. Reactive Machines
 2. Limited Memory
 3. Theory of Mind
