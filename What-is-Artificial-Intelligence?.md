@@ -1,7 +1,6 @@
 # Artificial Intelligence
 
 ## What is Artificial Intelligence?
-### History of AI
 
 ## The Four Types of Artificial Intelligence
 1. Reactive Machines
