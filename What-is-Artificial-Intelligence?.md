@@ -1,4 +1,4 @@
-# What is Artificial Intelligence
+# What is Artificial Intelligence?
 
 ## Introduction
 
