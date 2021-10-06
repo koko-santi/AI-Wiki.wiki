@@ -1,5 +1,5 @@
 # What is Artificial Intelligence?
 
-## Introduction
+## Introduction 
 
 ## History of AI
