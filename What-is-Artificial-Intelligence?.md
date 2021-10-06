@@ -1,8 +1,9 @@
 # Artificial Intelligence
 
-## What is Artificial Intelligence?
+## What is Artificial Intelligence (AI)?
+### Goals of AI
 
-## The Four Types of Artificial Intelligence
+## Types of Artificial Intelligence
 1. Reactive Machines
 2. Limited Memory
 3. Theory of Mind
