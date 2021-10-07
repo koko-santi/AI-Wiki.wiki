@@ -7,5 +7,10 @@
 
 [[Examples of Future AI|https://github.com/koko-santi/AI-Wiki/wiki/Future-of-Artificial-Intelligence---Nille-Misa]]
 ###  [[Controversies|https://github.com/koko-santi/AI-Wiki/wiki/Controversies]]
+ [[Racism|https://github.com/koko-santi/AI-Wiki/wiki/Controversies]]
+
+ [[Homophobia|https://github.com/koko-santi/AI-Wiki/wiki/Controversies]]
+
+ [[Child Pornography|https://github.com/koko-santi/AI-Wiki/wiki/Controversies]]
 ###  [[Resources|https://github.com/koko-santi/AI-Wiki/wiki/Resources]]
 ###  [[Contact|https://github.com/koko-santi/AI-Wiki/wiki/contact]]
