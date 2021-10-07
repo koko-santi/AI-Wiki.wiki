@@ -5,7 +5,7 @@ OpenAI, a San Francisco-based Artificial Intelligence agency created GPT-3, an A
 Due to the fact many people were feeding the AI racist stereotypes from the internet, it produced hate speech and other types of harmful language. Researches discovered that heavily censoring the information the program received was the only way to stop it from developing more racist concepts. 
 
 ### Homophobia
-Issues with AI developing racist ideas were also found with AI generating biases against the LGBT community. As a result, developers chose to remove all mentions of gay and lesbian. This however simply resulted in the erasure and censorship of these communities. Similar issues have been seen in Instagram's ai generated algorithms as well.
+Issues with AI developing racist ideas were also found with AI generating biases against the LGBT community. As a result, developers chose to remove all mentions of gay and lesbian. This resulted in the erasure and censorship of these communities. Similar complaints have been expressed in Instagram's ai generated algorithms as well.
 
 ### Child Pornography
 The startup Latitude created an online Dungeons and Dragons game that incorporated OpenAI's artificial intelligence language. The game titled "AI Dungeon" encouraged human-AI collaboration. Quickly after its launch, it was discovered that players were prompting the technology to create inappropriate situations involving minors. As a result, the company deployed human moderators who banned all sexual content. Doing so triggered the dispersal of many users. Users complained of privacy concerns regarding moderators reading their personal chats with AI. 
