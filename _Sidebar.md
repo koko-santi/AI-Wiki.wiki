@@ -11,6 +11,6 @@
 
  [[Homophobia|https://github.com/koko-santi/AI-Wiki/wiki/Ethical-Concerns]]
 
- [[Child Pornography|https://github.com/koko-santi/AI-Wiki/wiki/Controversies]]
+ [[Child Pornography|https://github.com/koko-santi/AI-Wiki/wiki/Ethical-Concerns]]
 ###  [[Resources|https://github.com/koko-santi/AI-Wiki/wiki/Resources]]
 ###  [[Contact|https://github.com/koko-santi/AI-Wiki/wiki/contact]]
