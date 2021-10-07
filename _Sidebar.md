@@ -4,6 +4,7 @@
 ###  [[Effects of AI|https://github.com/koko-santi/AI-Wiki/wiki/Effects-of-AI--Jercovie-Stewart]]
 ###  [[Future of AI|https://github.com/koko-santi/AI-Wiki/wiki/Future-of-Artificial-Intelligence---Nille-Misa]]
 [[Future AI|https://github.com/koko-santi/AI-Wiki/wiki/Future-of-Artificial-Intelligence---Nille-Misa]]
+
 [[Examples of Future AI|https://github.com/koko-santi/AI-Wiki/wiki/Future-of-Artificial-Intelligence---Nille-Misa]]
 ###  [[Controversies|https://github.com/koko-santi/AI-Wiki/wiki/Controversies]]
 ###  [[Resources|https://github.com/koko-santi/AI-Wiki/wiki/Resources]]
