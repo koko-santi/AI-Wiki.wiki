@@ -1,8 +1,8 @@
 
  1. [[Home|https://github.com/koko-santi/AI-Wiki/wiki]]
- 2. [[What is Artificial Intellegence?|https://github.com/koko-santi/AI-Wiki/wiki/What-is-Artificial-Intelligence%3F]]
- 3. [[Effects of AI|https://github.com/koko-santi/AI-Wiki/wiki/Effects-of-AI--Jercovie-Stewart]]
- 4. [[Future of AI|https://github.com/koko-santi/AI-Wiki/wiki/Future-of-Artificial-Intelligence---Nille-Misa]]
- 5. [[Ethical Concerns|https://github.com/koko-santi/AI-Wiki/wiki/Ethical-Concerns]]
+ 2. [[What is Artificial Intellegence?|https://github.com/koko-santi/AI-Wiki/wiki/What-is-Artificial-Intelligence%3F]]-Rachel
+ 3. [[Effects of AI|https://github.com/koko-santi/AI-Wiki/wiki/Effects-of-AI--Jercovie-Stewart]]-Jercovie Stewart
+ 4. [[Future of AI|https://github.com/koko-santi/AI-Wiki/wiki/Future-of-Artificial-Intelligence---Nille-Misa]]-Nille Misa
+ 5. [[Ethical Concerns|https://github.com/koko-santi/AI-Wiki/wiki/Ethical-Concerns]]-Kora Santiago Puddin'
  6. [[Resources|https://github.com/koko-santi/AI-Wiki/wiki/Resources]]
  7. [[Contact|https://github.com/koko-santi/AI-Wiki/wiki/contact]]
