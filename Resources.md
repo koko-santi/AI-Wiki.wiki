@@ -1,11 +1,18 @@
-#  [[What is Artificial Intellegence?|https://github.com/koko-santi/AI-Wiki/wiki/What-is-Artificial-Intelligence%3F]]
-#  [[Effects of AI|https://github.com/koko-santi/AI-Wiki/wiki/Effects-of-AI--Jercovie-Stewart]]
-#  [[Future of AI|https://github.com/koko-santi/AI-Wiki/wiki/Future-of-Artificial-Intelligence---Nille-Misa]]
+##  [[What is Artificial Intellegence?|https://github.com/koko-santi/AI-Wiki/wiki/What-is-Artificial-Intelligence%3F]]
+##  [[Effects of AI|https://github.com/koko-santi/AI-Wiki/wiki/Effects-of-AI--Jercovie-Stewart]]
+##  [[Future of AI|https://github.com/koko-santi/AI-Wiki/wiki/Future-of-Artificial-Intelligence---Nille-Misa]]
 https://builtin.com/artificial-intelligence/artificial-intelligence-future
 
 https://www.forbes.com/sites/ashleystahl/2021/03/10/how-ai-will-impact-the-future-of-work-and-life/?sh=7f5c609979a3
 
 https://developer.nvidia.com/blog/startup-goat-uses-ai-to-verify-shoe-authenticity/#:~:text=Using%20deep%20learning%2C%20GOAT%20helps,the%20product%20to%20the%20buyer.
-#  [[Ethical Concerns|https://github.com/koko-santi/AI-Wiki/wiki/Ethical-Concerns]]
+##  [[Ethical Concerns|https://github.com/koko-santi/AI-Wiki/wiki/Ethical-Concerns]]
+Bossmann                                Julia Bossmann, J. (n.d.). Top 9 ethical issues in Artificial Intelligence. World Economic Forum. Retrieved October 7, 2021, from https://www.weforum.org/agenda/2016/10/top-10-ethical-issues-in-artificial-intelligence/. 
+Buranyi, S. (2017, August 8). Rise of the racist robots – how AI is learning all our worst impulses. The Guardian. Retrieved October 7, 2021, from https://www.theguardian.com/inequality/2017/aug/08/rise-of-the-racist-robots-how-ai-is-learning-all-our-worst-impulses. 
+Johnson, K. (2021, June 17). The efforts to make text-based AI less racist and terrible. Wired. Retrieved October 7, 2021, from https://www.wired.com/story/efforts-make-text-ai-less-racist-terrible/. 
+Metz, C. (2021, March 15). Who is making sure the A.I. machines aren't racist? The New York Times. Retrieved October 7, 2021, from https://www.nytimes.com/2021/03/15/technology/artificial-intelligence-google-bias.html. 
+Pazzanese, C. (2020, December 4). Ethical concerns mount as AI takes bigger decision-making role. Harvard Gazette. Retrieved October 7, 2021, from https://news.harvard.edu/gazette/story/2020/10/ethical-concerns-mount-as-ai-takes-bigger-decision-making-role/. 
+Rohde, K., Vukovic, R., Zeldich, M., Ramesh, S., Hershkowitz, J., &amp; Farkas, G. (2021, September 28). Benefits &amp; risks of artificial intelligence. Future of Life Institute. Retrieved October 7, 2021, from https://futureoflife.org/background/benefits-risks-of-artificial-intelligence/. 
+Simonite, T. (2021, May 5). It began as an AI-fueled dungeon game. it got much darker. Wired. Retrieved October 7, 2021, from https://www.wired.com/story/ai-fueled-dungeon-game-got-much-darker/. 
 
 
