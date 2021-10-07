@@ -6,7 +6,7 @@
 [[Future AI|https://github.com/koko-santi/AI-Wiki/wiki/Future-of-Artificial-Intelligence---Nille-Misa]]
 
 [[Examples of Future AI|https://github.com/koko-santi/AI-Wiki/wiki/Future-of-Artificial-Intelligence---Nille-Misa]]
-###  [[Controversies|https://github.com/koko-santi/AI-Wiki/wiki/Controversies]]
+###  [[Ethical Concerns|https://github.com/koko-santi/AI-Wiki/wiki/Controversies]]
  [[Racism|https://github.com/koko-santi/AI-Wiki/wiki/Controversies]]
 
  [[Homophobia|https://github.com/koko-santi/AI-Wiki/wiki/Controversies]]
