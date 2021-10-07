@@ -1,1 +1,7 @@
-#  [[Home|https://github.com/koko-santi/AI-Wiki/wiki]]
+#  [[my internal link|internal-ref]]
+##  [[my internal link|internal-ref]]
+##  [[my internal link|internal-ref]]
+##  [[my internal link|internal-ref]]
+##  [[my internal link|internal-ref]]
+##  [[my internal link|internal-ref]]
+##  [[my internal link|internal-ref]]
