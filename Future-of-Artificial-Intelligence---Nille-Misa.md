@@ -9,4 +9,4 @@ Artificial Intelligence is becoming the standard in all businesses today, not ju
 # Examples of Future AI
 ![](https://cacm.acm.org/system/assets/0003/6625/022720_TESLA_Tesla.large.jpg?1582824417&1582824416) Artificial intelligence is at the heart of Tesla's efforts to develop more advanced driver-assistance features and, eventually, fully autonomous vehicles. Tesla's Autopilot relies on sensors to help drivers with steering, maintaining a safe distance from other vehicles on the highway and other tasks. I wouldn't be surprised if Tesla ends up venturing into creating their own airline and producing autonomous aircrafts. 
 
-![](https://image.goat.com/crop/375/attachments/product_template_additional_pictures/images/055/739/429/original/758358_01.jpg.jpeg?1623164623)
+![](https://www.copjordan.com/image/cache/catalog/journal3/Air-Jordan-7/Air%20Jordan%207%20Retro%20Black%20Patent%20Unisex%20Basketball%20Shoes%20BlackAnthracite-Smoke%20Grey-Br%20313358%20006%20AJ7%20Jordan%20Sneakers%20(1)-250x250.jpg)
