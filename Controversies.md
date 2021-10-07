@@ -4,12 +4,12 @@
 OpenAI, a San Francisco-based Artificial Intelligence agency created GPT-3, an AI language model which launched as open source. The machine was digesting information from across the internet. As a result, it exhibited biased against racial minority groups. It most often endorsed violence towards Muslims. Studies found that feeding it positive information about Muslims reduced how often it discussed violence against Muslims by 40%.
 Due to the fact many people were feeding the AI racist stereotypes from the internet, it produced hate speech and other types of harmful language. Researches discovered that heavily censoring the information the program received was the only way to stop it from developing more racist concepts. 
 
-###AI Homophobia
+### AI Homophobia
 Issues with AI developing racist ideas were also found with AI generating biases against the LGBT community. As a result, developers chose to remove all mentions of gay and lesbian. This however simply resulted in the erasure and censorship of these communities. Similar issues have been seen in Instagram's ai generated algorithms as well.
 
-###Child Pornography
+### Child Pornography
 
-## AI Take Over
+##  AI Take Over
 
 GPT-3 makes racist jokes, condones terrorism, and accuses people of being rapists.
 https://www.weforum.org/agenda/2016/10/top-10-ethical-issues-in-artificial-intelligence/
