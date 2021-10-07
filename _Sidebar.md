@@ -5,4 +5,4 @@
 ###  [[Future of AI|https://github.com/koko-santi/AI-Wiki/wiki/Future-of-Artificial-Intelligence---Nille-Misa]]
 ###  [[Controversies|https://github.com/koko-santi/AI-Wiki/wiki/Controversies]]
 ###  [[Resources|https://github.com/koko-santi/AI-Wiki/wiki/Resources]]
-###  [[Contact|https://github.com/koko-santi/AI-Wiki/wiki/contact]
+###  [[Contact|https://github.com/koko-santi/AI-Wiki/wiki/contact]]
