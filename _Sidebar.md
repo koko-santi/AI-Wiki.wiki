@@ -3,6 +3,7 @@
 ###  [[What is Artificial Intellegence?|https://github.com/koko-santi/AI-Wiki/wiki/What-is-Artificial-Intelligence%3F]]
 ###  [[Effects of AI|https://github.com/koko-santi/AI-Wiki/wiki/Effects-of-AI--Jercovie-Stewart]]
 ###  [[Future of AI|https://github.com/koko-santi/AI-Wiki/wiki/Future-of-Artificial-Intelligence---Nille-Misa]]
+[[Future of AI|Examples of Future AI]]
 ###  [[Controversies|https://github.com/koko-santi/AI-Wiki/wiki/Controversies]]
 ###  [[Resources|https://github.com/koko-santi/AI-Wiki/wiki/Resources]]
 ###  [[Contact|https://github.com/koko-santi/AI-Wiki/wiki/contact]]
