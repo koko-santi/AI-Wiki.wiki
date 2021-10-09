@@ -1,7 +1,7 @@
 ### Rachel Purganan
-[GitHub](insert-ur-github-url-here.com)
+[GitHub](https://github.com/rachelpurganan)
 
-[LinkedIn](inserti-ur-linkedin-url-here.com)
+[LinkedIn](https://www.linkedin.com/in/rachel-purganan-a230a9223/)
 
 
 
