@@ -1,4 +1,12 @@
-##  [[What is Artificial Intellegence?|https://github.com/koko-santi/AI-Wiki/wiki/What-is-Artificial-Intelligence%3F]]
+##  [[What is Artificial Intelligence?|https://github.com/koko-santi/AI-Wiki/wiki/What-is-Artificial-Intelligence%3F]]
+
+https://www.merriam-webster.com/dictionary/artificial%20intelligence
+https://www.britannica.com/technology/artificial-intelligence
+https://www.brookings.edu/research/what-is-artificial-intelligence/
+https://www.sas.com/en_us/insights/analytics/what-is-artificial-intelligence.html
+https://www.forbes.com/sites/cognitiveworld/2019/06/19/7-types-of-artificial-intelligence/?sh=59cff0c6233e
+
+
 ##  [[Effects of AI|https://github.com/koko-santi/AI-Wiki/wiki/Effects-of-AI--Jercovie-Stewart]]
 ##  [[Future of AI|https://github.com/koko-santi/AI-Wiki/wiki/Future-of-Artificial-Intelligence---Nille-Misa]]
 https://builtin.com/artificial-intelligence/artificial-intelligence-future
