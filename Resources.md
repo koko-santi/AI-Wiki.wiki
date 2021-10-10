@@ -6,7 +6,7 @@ https://builtin.com/artificial-intelligence/artificial-intelligence-future
 https://www.forbes.com/sites/ashleystahl/2021/03/10/how-ai-will-impact-the-future-of-work-and-life/?sh=7f5c609979a3
 
 https://developer.nvidia.com/blog/startup-goat-uses-ai-to-verify-shoe-authenticity/#:~:text=Using%20deep%20learning%2C%20GOAT%20helps,the%20product%20to%20the%20buyer.
-##  [[Ethical Concerns|https://github.com/koko-santi/AI-Wiki/wiki/Ethical-Concerns]]
+##  [[Ethical Concerns and Controversies|https://github.com/koko-santi/AI-Wiki/wiki/Ethical-Concerns-and-Controversies/]]
 Bossmann                                Julia Bossmann, J. (n.d.). Top 9 ethical issues in Artificial Intelligence. World Economic Forum. Retrieved October 7, 2021, from https://www.weforum.org/agenda/2016/10/top-10-ethical-issues-in-artificial-intelligence/. 
 
 Buranyi, S. (2017, August 8). Rise of the racist robots – how AI is learning all our worst impulses. The Guardian. Retrieved October 7, 2021, from https://www.theguardian.com/inequality/2017/aug/08/rise-of-the-racist-robots-how-ai-is-learning-all-our-worst-impulses.
