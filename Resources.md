@@ -1,11 +1,12 @@
 ##  [[What is Artificial Intelligence?|https://github.com/koko-santi/AI-Wiki/wiki/What-is-Artificial-Intelligence%3F]]
 
-https://www.merriam-webster.com/dictionary/artificial%20intelligence
-https://www.britannica.com/technology/artificial-intelligence
-https://www.brookings.edu/research/what-is-artificial-intelligence/
-https://www.sas.com/en_us/insights/analytics/what-is-artificial-intelligence.html
-https://www.forbes.com/sites/cognitiveworld/2019/06/19/7-types-of-artificial-intelligence/?sh=59cff0c6233e
+“Artificial Intelligence.” Merriam-Webster.com Dictionary, Merriam-Webster, https://www.merriam-webster.com/dictionary/artificial%20intelligence.
 
+Copeland, B.J. "Artificial Intelligence". Encyclopedia Britannica, 11 Aug. 2020, https://www.britannica.com/technology/artificial-intelligence. Accessed 10 October 2021.
+
+Joshi, Naveen. “7 Types of Artificial Intelligence.” Forbes, Forbes Magazine, 26 June 2019, https://www.forbes.com/sites/cognitiveworld/2019/06/19/7-types-of-artificial-intelligence/?sh=59cff0c6233e. 
+
+West, Darrell M. “What Is Artificial Intelligence?” Brookings, Brookings, 25 Oct. 2019, https://www.brookings.edu/research/what-is-artificial-intelligence/. 
 
 ##  [[Effects of AI|https://github.com/koko-santi/AI-Wiki/wiki/Effects-of-AI--Jercovie-Stewart]]
 ##  [[Future of AI|https://github.com/koko-santi/AI-Wiki/wiki/Future-of-Artificial-Intelligence---Nille-Misa]]
