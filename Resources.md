@@ -9,6 +9,15 @@ Joshi, Naveen. “7 Types of Artificial Intelligence.” Forbes, Forbes Magazine
 West, Darrell M. “What Is Artificial Intelligence?” Brookings, Brookings, 25 Oct. 2019, https://www.brookings.edu/research/what-is-artificial-intelligence/. 
 
 ##  [[Effects of AI|https://github.com/koko-santi/AI-Wiki/wiki/Effects-of-AI--Jercovie-Stewart]]
+
+"Application of Artificial Intelligence (AI) in Prosthetic and Orthotic Rehabilitation", By Smita Nayak and Rajesh Kumar Das, Submitted: May 10th 2020Reviewed: September 6th 2020Published: October 7th 2020, [https://www.intechopen.com/chapters/73486](https://www.intechopen.com/chapters/73486)
+
+SCIENCE TRANSLATIONAL MEDICINE, Volume 12| Issue 533, March 2020, [https://medicalfuturist.com/the-future-of-prosthetics-depends-on-a-i/](https://medicalfuturist.com/the-future-of-prosthetics-depends-on-a-i/)
+
+[https://www.pewresearch.org/internet/2018/12/10/artificial-intelligence-and-the-future-of-humans/](https://www.pewresearch.org/internet/2018/12/10/artificial-intelligence-and-the-future-of-humans/)
+
+[https://news.mit.edu/2020/how-many-jobs-robots-replace-0504](https://news.mit.edu/2020/how-many-jobs-robots-replace-0504)
+
 ##  [[Future of AI|https://github.com/koko-santi/AI-Wiki/wiki/Future-of-Artificial-Intelligence---Nille-Misa]]
 https://builtin.com/artificial-intelligence/artificial-intelligence-future
 
