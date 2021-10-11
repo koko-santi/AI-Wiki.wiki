@@ -1,4 +1,4 @@
-## Pros 
+## Pros of Artificial Intelligence (AI) 
 
 ![](https://cdn.medicalfuturist.com/wp-content/uploads/2020/08/AI-prosthetic-768x463.jpg)
 
@@ -8,7 +8,7 @@ When it comes to artificial intelligence (AI), the world today is impressed with
 
 With the help of Artificial Intelligence (AI), sensory capabilities of a human arm are more likely to be successful with a prosthetic arm. So now, not only will the amputees be able to have a prosthetic arm, but now they will be able to have active nerves within it to help them feel. The foundation of incorporating artificial intelligence is that the algorithm interprets nerve signals from the patient's muscles that will allow for the prosthesis to be controlled more precisely. A study was published in Science Translational Medicine by researchers from the University of Michigan in March 2020 states a new method to incorporate the technology with more options of prostheses. With the advances of artificial intelligence (AI), the amount of possibilities for humans are endless.
 
-## Cons
+## Cons of Artificial Intelligence (AI)
 
 ![](https://www.researchgate.net/profile/Salvatore_Vicidomini/publication/328277241/figure/download/fig4/AS:681683045072896@1539537311491/SOURCES-https-wwwresearchgatenet-publication-328277241.png)
 
