@@ -8,7 +8,7 @@
 ### [[Jercovie Stewart|https://github.com/koko-santi/AI-Wiki/wiki/Effects-of-Artificial-Intelligence-(AI)]]
 [GitHub](https://github.com/Jstewart1995)
 
-[LinkedIn](inserti-ur-linkedin-url-here.com)
+[LinkedIn](https://www.linkedin.com/feed/)
 
 ### [[Nille Misa|https://github.com/koko-santi/AI-Wiki/wiki/Future-of-Artificial-Intelligence---Nille-Misa]]
 [GitHub](insert-ur-github-url-here.com)
