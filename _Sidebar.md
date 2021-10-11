@@ -9,10 +9,10 @@
 
 
 
-###  [[Effects of Artificial Intelligence (AI)|https://github.com/koko-santi/AI-Wiki/wiki/Effects-of-AI--Jercovie-Stewart]]
-[[Pros|https://github.com/koko-santi/AI-Wiki/wiki/Effects-of-AI--Jercovie-Stewart]]
+###  [[Effects of Artificial Intelligence (AI)|https://github.com/koko-santi/AI-Wiki/wiki/Effects-of-Artificial-Intelligence-(AI)]]
+[[Pros|https://github.com/koko-santi/AI-Wiki/wiki/Effects-of-Artificial-Intelligence-(AI)]]
 
-[[Cons|https://github.com/koko-santi/AI-Wiki/wiki/Effects-of-AI--Jercovie-Stewart]]
+[[Cons|https://github.com/koko-santi/AI-Wiki/wiki/Effects-of-Artificial-Intelligence-(AI)]]
 
 ###  [[Future of AI|https://github.com/koko-santi/AI-Wiki/wiki/Future-of-Artificial-Intelligence---Nille-Misa]]
 [[Future AI|https://github.com/koko-santi/AI-Wiki/wiki/Future-of-Artificial-Intelligence---Nille-Misa]]
