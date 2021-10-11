@@ -1,5 +1,3 @@
-# Effects of AI
-
 ## Pros 
 ![](https://cdn.medicalfuturist.com/wp-content/uploads/2020/08/AI-prosthetic-768x463.jpg)
 
