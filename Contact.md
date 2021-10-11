@@ -5,7 +5,7 @@
 
 
 
-### [[Jercovie Stewart|https://github.com/koko-santi/AI-Wiki/wiki/Effects-of-AI--Jercovie-Stewart]]
+### [[Jercovie Stewart|https://github.com/koko-santi/AI-Wiki/wiki/Effects-of-Artificial-Intelligence-(AI)]]
 [GitHub](insert-ur-github-url-here.com)
 
 [LinkedIn](inserti-ur-linkedin-url-here.com)
