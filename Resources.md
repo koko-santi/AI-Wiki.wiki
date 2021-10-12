@@ -40,8 +40,6 @@ Metz, C. (2021, March 15). Who is making sure the A.I. machines aren't racist? T
 
 Pazzanese, C. (2020, December 4). Ethical concerns mount as AI takes bigger decision-making role. Harvard Gazette. Retrieved October 7, 2021, from https://news.harvard.edu/gazette/story/2020/10/ethical-concerns-mount-as-ai-takes-bigger-decision-making-role/. 
 
-Rohde, K., Vukovic, R., Zeldich, M., Ramesh, S., Hershkowitz, J., &amp; Farkas, G. (2021, September 28). Benefits &amp; risks of artificial intelligence. Future of Life Institute. Retrieved October 7, 2021, from https://futureoflife.org/background/benefits-risks-of-artificial-intelligence/. 
-
 Simonite, T. (2021, May 5). It began as an AI-fueled dungeon game. it got much darker. Wired. Retrieved October 7, 2021, from https://www.wired.com/story/ai-fueled-dungeon-game-got-much-darker/. 
 
 
