@@ -4,9 +4,9 @@
 [LinkedIn](https://www.linkedin.com/in/rachel-purganan-a230a9223/)
 
 ### [[Firew Kahsay|https://github.com/koko-santi/AI-Wiki/wiki/History-Of-AI]]
-[GitHub]()
+[GitHub](https://github.com/firew1211)
 
-[LinkedIn](inserti-ur-linkedin-url-here.com)
+[LinkedIn](https://www.linkedin.com/in/firew-kahsay-0b0222223/)
 
 
 
