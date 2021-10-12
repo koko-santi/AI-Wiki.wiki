@@ -7,7 +7,7 @@
 
 [[Examples of Artificial Intelligence|https://github.com/koko-santi/AI-Wiki/wiki/What-is-Artificial-Intelligence%3F]]
 
-
+###  [[History of AI|https://github.com/koko-santi/AI-Wiki/wiki/History-Of-AI]]
 
 ###  [[Effects of Artificial Intelligence (AI)|https://github.com/koko-santi/AI-Wiki/wiki/Effects-of-Artificial-Intelligence-(AI)]]
 [[Pros|https://github.com/koko-santi/AI-Wiki/wiki/Effects-of-Artificial-Intelligence-(AI)]]
