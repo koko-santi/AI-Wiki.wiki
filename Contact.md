@@ -21,7 +21,7 @@
 [LinkedIn](https://www.linkedin.com/in/kora-santiago-puddin-39804b223/)
 
 ### Firew
-[GitHub](insert-ur-github-url-here.com)
+[GitHub]()
 
 [LinkedIn](inserti-ur-linkedin-url-here.com)
 
