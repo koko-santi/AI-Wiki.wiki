@@ -3,6 +3,11 @@
 
 [LinkedIn](https://www.linkedin.com/in/rachel-purganan-a230a9223/)
 
+### [[Firew Kahsay|https://github.com/koko-santi/AI-Wiki/wiki/History-Of-AI]]
+[GitHub]()
+
+[LinkedIn](inserti-ur-linkedin-url-here.com)
+
 
 
 ### [[Jercovie Stewart|https://github.com/koko-santi/AI-Wiki/wiki/Effects-of-Artificial-Intelligence-(AI)]]
@@ -20,8 +25,4 @@
 
 [LinkedIn](https://www.linkedin.com/in/kora-santiago-puddin-39804b223/)
 
-### Firew
-[GitHub]()
-
-[LinkedIn](inserti-ur-linkedin-url-here.com)
 
