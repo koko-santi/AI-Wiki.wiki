@@ -8,6 +8,11 @@ Joshi, Naveen. “7 Types of Artificial Intelligence.” Forbes, Forbes Magazine
 
 West, Darrell M. “What Is Artificial Intelligence?” Brookings, Brookings, 25 Oct. 2019, https://www.brookings.edu/research/what-is-artificial-intelligence/. 
 
+##  [[History of AI|https://github.com/koko-santi/AI-Wiki/wiki/History-Of-AI]]
+
+Hi Firew! Insert your resources here 
+
+
 ##  [[Effects of AI|https://github.com/koko-santi/AI-Wiki/wiki/Effects-of-AI--Jercovie-Stewart]]
 
 "Application of Artificial Intelligence (AI) in Prosthetic and Orthotic Rehabilitation", By Smita Nayak and Rajesh Kumar Das, Submitted: May 10th 2020Reviewed: September 6th 2020Published: October 7th 2020, [https://www.intechopen.com/chapters/73486](https://www.intechopen.com/chapters/73486)
