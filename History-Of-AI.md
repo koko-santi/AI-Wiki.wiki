@@ -1,1 +1,1 @@
-<img src="<img src="https://thumbor.forbes.com/thumbor/960x0/https%3A%2F%2Fblogs-images.forbes.com%2Fcognitiveworld%2Ffiles%2F2019%2F06%2F7-types-of-artificial-intelligence.jpg" width="400" height="400">" width="400" height="400">
+ss
