@@ -10,7 +10,7 @@ West, Darrell M. “What Is Artificial Intelligence?” Brookings, Brookings, 25
 
 ##  [[History of AI|https://github.com/koko-santi/AI-Wiki/wiki/History-Of-AI]]
 
-Hi Firew! Insert your resources here 
+
 
 
 ##  [[Effects of AI|https://github.com/koko-santi/AI-Wiki/wiki/Effects-of-AI--Jercovie-Stewart]]
