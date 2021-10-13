@@ -15,11 +15,14 @@ His talk focused on the concept of enormous industries that produce artificial i
 In 1927, Fritz Lang's science fiction picture Metropolis depicted a robotic girl who'd been visually unrecognizable from the typical appearance from which it drew her inspiration. The metropolis is then attacked by the machine intelligence robot-girl, inflicting devastation on contemporary Berlin. This animation is significant since it was the first on-screen description of a robot, and it inspired another well-known non-human
 "<img align ="right" width="200" height="112" src="https://learn.g2crowd.com/hubfs/metropolis-scientist.jpg">
 Gakutensoku, Japan's earliest robot, was created in 1929 by Japanese scientist and professor Makoto Nishimura. Gakutensoku translates to "comprehension from natural principles," implying that the machine intelligence mind of the robot can learn from humans and environment. It might move its face and hands, as well as vary its expressive motions.
-"<img align ="left" width="130" height="113" src="https://learn.g2crowd.com/hubfs/gakutensoku_original.jpg">
+
+
+
 
 ## In the 1950s, artificial intelligence
 
-During the 1950s, several advancements in artificial intelligence were created, thanks to a rise in research-based AI outcomes from various software developers among others. “Programming a Computer for Professional Chess," written by Claude Shannon, "the inventor of information theory," was the first essay to outline the construction of a chess-playing computer program.
+During the 1950s, several advancements in artificial intelligence were created, thanks to a rise in research-based AI outcomes from various software
+"<img align ="left" width="130" height="113" src="https://learn.g2crowd.com/hubfs/gakutensoku_original.jpg"> developers among others. “Programming a Computer for Professional Chess," written by Claude Shannon, "the inventor of information theory," was the first essay to outline the construction of a chess-playing computer program.
 "<img align ="right" width="150" height="225" src="https://learn.g2crowd.com/hubfs/claude%20shannon_chess.png">
 Alan Turing proposed The Imitation Game, a challenge as to whether the robotic systems can comprehend, in his book "Computing Machinery and Intelligence." This was the basis for the Turing Test, which looked into technology (artificial) intelligence. Turing's study focused on a computer's ability to think as if it were a human. The Turing Test, which examines computer intellect, comprehension, and competence, became a critical component of the artificial intelligence paradigm.
 
