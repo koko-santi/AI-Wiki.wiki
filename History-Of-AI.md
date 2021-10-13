@@ -4,3 +4,4 @@
 
 ##Artificial intelligence (AI) was employed from 380 BC until 1900 AD.
 Diverse mathematicians, theologians, scientists, academicians, and philosophers pondered technological processes, computing machines, and numeric systems around 380 BC and the mid-1600s, which consequently resulted in the conception of mechanized "human" consciousness in non-human entities. The early 1700s: Available literature began to address representations into all machines analogous to computer systems. The engine was described in Jonathan Swift's work "Gulliver's Travels" as one of the most substantial achievements to future technical breakthroughs, specifically a microcomputer. The goal of this breakthrough was to boost intellect and scientific capabilities to the point in which the most inept person appeared adept with the help and expertise of a non-human brain. 
+<img align ="right" width="500" height="525" src="https://learn.g2crowd.com/hubfs/engine_gulliver's%20travels.png">
