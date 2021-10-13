@@ -9,6 +9,10 @@ Joshi, Naveen. “7 Types of Artificial Intelligence.” Forbes, Forbes Magazine
 West, Darrell M. “What Is Artificial Intelligence?” Brookings, Brookings, 25 Oct. 2019, https://www.brookings.edu/research/what-is-artificial-intelligence/. 
 
 ##  [[History of AI|https://github.com/koko-santi/AI-Wiki/wiki/History-Of-AI]]
+https://direct.mit.edu/isal/proceedings/isal/33/5/102886
+https://www.abelard.org/turpap/turpap.php
+https://www.scienceopen.com/hosted-document?doi=10.14236/ewic/EVA2017.9
+
 
 
 
