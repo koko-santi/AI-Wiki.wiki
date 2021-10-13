@@ -36,9 +36,13 @@ Buranyi, S. (2017, August 8). Rise of the racist robots – how AI is learning a
  
 Johnson, K. (2021, June 17). The efforts to make text-based AI less racist and terrible. Wired. Retrieved October 7, 2021, from https://www.wired.com/story/efforts-make-text-ai-less-racist-terrible/. 
 
+Levin, S. (2017, September 7). New AI can work out whether you're gay or straight from a photograph. The Guardian. Retrieved October 13, 2021, from https://www.theguardian.com/technology/2017/sep/07/new-artificial-intelligence-can-tell-whether-youre-gay-or-straight-from-a-photograph. 
+
 Metz, C. (2021, March 15). Who is making sure the A.I. machines aren't racist? The New York Times. Retrieved October 7, 2021, from https://www.nytimes.com/2021/03/15/technology/artificial-intelligence-google-bias.html. 
 
 Pazzanese, C. (2020, December 4). Ethical concerns mount as AI takes bigger decision-making role. Harvard Gazette. Retrieved October 7, 2021, from https://news.harvard.edu/gazette/story/2020/10/ethical-concerns-mount-as-ai-takes-bigger-decision-making-role/. 
+
+Seagal, M., By, -, Mark SegalMark Segal is an American journalist. He is the founder and publisher of Philadelphia Gay News and has won numerous journalism awards for his column "Mark My Words, Segal, M., &amp; Mark Segal is an American journalist. He is the founder and publisher of Philadelphia Gay News and has won numerous journalism awards for his column "Mark My Words. (2021, March 24). The homophobia of Artificial Intelligence. Philadelphia Gay News. Retrieved October 13, 2021, from https://epgn.com/2021/03/24/the-homophobia-of-artificial-intelligence/. 
 
 Simonite, T. (2021, May 5). It began as an AI-fueled dungeon game. it got much darker. Wired. Retrieved October 7, 2021, from https://www.wired.com/story/ai-fueled-dungeon-game-got-much-darker/. 
 
