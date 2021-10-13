@@ -3,10 +3,12 @@
 
 
 ##Artificial intelligence (AI) was employed from 380 BC until 1900 AD.
+
 Diverse mathematicians, theologians, scientists, academicians, and philosophers pondered technological processes, computing machines, and numeric systems around 380 BC and the mid-1600s, which consequently resulted in the conception of mechanized "human" consciousness in non-human entities. The early 1700s: Available literature began to address representations into all machines analogous to computer systems. The engine was described in Jonathan Swift's work "Gulliver's Travels" as one of the most substantial achievements to future technical breakthroughs, specifically a microcomputer. The goal of this breakthrough was to boost intellect and scientific capabilities to the point in which the most inept person appeared adept with the help and expertise of a non-human brain. 
 <img align ="right" width="500" height="525" src="https://learn.g2crowd.com/hubfs/engine_gulliver's%20travels.png">
 
 ##1900-1930: Artificial Intelligence
+
 The rate of artificial intelligence invention accelerated dramatically after the 1900s arrived. In 1921: Karel apek, a Czech actor, publishes "Rossum's International Robots," a science fantasy production 
 "<img align ="right" width="500" height="525" src="https://learn.g2crowd.com/hubfs/engine_gulliver's%20travels.png">
 
@@ -17,6 +19,7 @@ Gakutensoku, Japan's earliest robot, was created in 1929 by Japanese scientist a
 "<img align ="right" width="500" height="525" src="https://learn.g2crowd.com/hubfs/gakutensoku_original.jpg">
 
 ##In the 1950s, artificial intelligence
+
 During the 1950s, several advancements in artificial intelligence were created, thanks to a rise in research-based AI outcomes from various software developers among others. “Programming a Computer for Professional Chess," written by Claude Shannon, "the inventor of information theory," was the first essay to outline the construction of a chess-playing computer program.
 "<img align ="right" width="500" height="525" src="https://learn.g2crowd.com/hubfs/claude%20shannon_chess.png">
 Alan Turing proposed The Imitation Game, a challenge as to whether the robotic systems can comprehend, in his book "Computing Machinery and Intelligence." This was the basis for the Turing Test, which looked into technology (artificial) intelligence. Turing's study focused on a computer's ability to think as if it were a human. The Turing Test, which examines computer intellect, comprehension, and competence, became a critical component of the artificial intelligence paradigm.
