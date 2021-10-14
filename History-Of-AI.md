@@ -22,7 +22,7 @@ Gakutensoku, Japan's earliest robot, was created in 1929 by Japanese scientist a
 ## In the 1950s, Artificial intelligence
 
 During the 1950s, several advancements in artificial intelligence were created, thanks to a rise in research-based AI outcomes from various software
-"<img align ="left" width="130" height="113" src="https://learn.g2crowd.com/hubfs/gakutensoku_original.jpg"> developers among others. “Programming a Computer for Professional Chess," written by Claude Shannon, "the inventor of information theory," was the first essay to outline the construction of a chess-playing computer program.
+ developers among others. “Programming a Computer for Professional Chess," written by Claude Shannon, "the inventor of information theory," was the first essay to outline the construction of a chess-playing computer program.
 "<img align ="right" width="150" height="225" src="https://learn.g2crowd.com/hubfs/claude%20shannon_chess.png">
 Alan Turing proposed The Imitation Game, a challenge as to whether the robotic systems can comprehend, in his book "Computing Machinery and Intelligence." This was the basis for the Turing Test, which looked into technology (artificial) intelligence. Turing's study focused on a computer's ability to think as if it were a human. The Turing Test, which examines computer intellect, comprehension, and competence, became a critical component of the artificial intelligence paradigm.
 
