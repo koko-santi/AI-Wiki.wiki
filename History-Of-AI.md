@@ -19,7 +19,7 @@ Gakutensoku, Japan's earliest robot, was created in 1929 by Japanese scientist a
 
 
 
-## In the 1950s, artificial intelligence
+## In the 1950s, Artificial intelligence
 
 During the 1950s, several advancements in artificial intelligence were created, thanks to a rise in research-based AI outcomes from various software
 "<img align ="left" width="130" height="113" src="https://learn.g2crowd.com/hubfs/gakutensoku_original.jpg"> developers among others. “Programming a Computer for Professional Chess," written by Claude Shannon, "the inventor of information theory," was the first essay to outline the construction of a chess-playing computer program.
